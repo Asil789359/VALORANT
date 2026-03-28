@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#ui {
+  display: flex;
+  gap: 10px;
+  margin: 10px;
+}
+
+#canvas {
+  border: 2px solid #fff;
+  cursor: crosshair;
+}
+
+#health, #score {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#players {
+  font-size: 14px;
+}

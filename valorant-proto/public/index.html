@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valorant Proto - Multiplayer Shooter</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <div id="ui">
+    <div id="room">Room: <input id="roomId" value="default" maxlength="20"></div>
+    <button id="join">Join Room</button>
+    <div id="health">Health: 100</div>
+    <div id="score">Score: 0</div>
+    <div id="players"></div>
+  </div>
+  <canvas id="canvas" width="800" height="600"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>

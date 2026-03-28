@@ -1,0 +1,13 @@
+{
+  "name": "valorant-proto",
+  "version": "1.0.0",
+  "description": "Simplified Valorant-like multiplayer FPS prototype with low-latency, sync, anti-cheat.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
